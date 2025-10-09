@@ -1,4 +1,4 @@
-How to Steup 
+How to Steup  Moodle version 4.2 to 5.1
 Step 1: Download Zip File
 Step2: Upload this in your Cpanel or Hostinger in enrol folder in your Moodle Directory
 Ste3: Extarct this in Enrol Directory
